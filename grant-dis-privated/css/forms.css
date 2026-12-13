@@ -1,0 +1,16 @@
+/* css/forms.css */
+.form-card{ max-width: 780px; }
+.form-actions{
+  display: flex; justify-content: flex-end; gap: 8px;
+  margin-top: var(--space-4); padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+}
+.form-section-title{
+  font-size: var(--fs-sm); font-weight: 700; color: var(--color-text);
+  margin-bottom: var(--space-3); padding-bottom: 6px;
+  border-bottom: 1px solid var(--color-border);
+}
+fieldset.approved-fields{ border: 1px dashed var(--color-border-strong); border-radius: var(--radius); padding: var(--space-4); margin-top: var(--space-3); }
+fieldset.approved-fields legend{ font-size: var(--fs-xs); font-weight: 700; color: var(--color-text-muted); text-transform: uppercase; padding: 0 6px; }
+
+.profiles-list-card{ margin-bottom: var(--space-5); }

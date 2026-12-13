@@ -1,0 +1,23 @@
+/* css/server.css - shared for server + withdrawal read-only/edit blocks */
+.notice-box{
+  display: flex; gap: 10px; align-items: flex-start;
+  background: var(--color-info-bg); border: 1px solid #bcd6ef;
+  color: #123c63; border-radius: var(--radius); padding: var(--space-3) var(--space-4);
+  font-size: var(--fs-sm); margin-bottom: var(--space-4);
+}
+.notice-box img{ width: 16px; height: 16px; margin-top: 2px; flex-shrink: 0; }
+
+.balance-strip{
+  display: flex; align-items: center; justify-content: space-between;
+  background: var(--color-primary-light); border: 1px solid #bcd6ef;
+  border-radius: var(--radius-lg); padding: var(--space-4); margin-bottom: var(--space-4);
+}
+.balance-strip .label{ font-size: var(--fs-xs); text-transform: uppercase; font-weight: 700; color: var(--color-primary-dark); }
+.balance-strip .amount{ font-size: var(--fs-xxl); font-weight: 800; color: var(--color-primary-dark); }
+
+.account-card{ max-width: 640px; }
+.readonly-field{
+  padding: 8px 10px; border-radius: var(--radius-sm);
+  background: var(--color-surface-alt); border: 1px solid var(--color-border);
+  font-size: var(--fs-base); font-weight: 600;
+}

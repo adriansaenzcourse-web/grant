@@ -1,0 +1,56 @@
+/* css/reset.css - minimal reset */
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body, div, span, h1, h2, h3, h4, h5, h6, p, ul, ol, li,
+form, fieldset, legend, table, th, td, tr, caption,
+button, input, select, textarea, label {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100vh;
+  line-height: 1.4;
+}
+
+ul, ol { list-style: none; }
+
+a { color: inherit; text-decoration: none; }
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+table { border-collapse: collapse; width: 100%; }
+
+img, svg { display: block; max-width: 100%; }
+
+input, select, textarea {
+  background: transparent;
+  border: none;
+  font-family: inherit;
+  color: inherit;
+}
+
+button:disabled, input:disabled, select:disabled, textarea:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+:focus-visible {
+  outline: 2px solid #0b5fb0;
+  outline-offset: 1px;
+}
+
+hr { border: none; border-top: 1px solid currentColor; opacity: 0.15; }

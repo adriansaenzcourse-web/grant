@@ -1,0 +1,49 @@
+/* css/dashboard.css */
+.stat-grid{
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+@media (max-width: 1100px){ .stat-grid{ grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 640px){ .stat-grid{ grid-template-columns: repeat(2, 1fr); } }
+
+.stat-card{
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+}
+.stat-card .label{ font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .3px; color: var(--color-text-muted); font-weight: 700; margin-bottom: 6px; }
+.stat-card .value{ font-size: var(--fs-xl); font-weight: 800; color: var(--color-text); }
+.stat-card.accent{ border-color: var(--color-primary); background: var(--color-primary-light); }
+.stat-card.accent .value{ color: var(--color-primary-dark); }
+
+.dash-grid{ display: grid; grid-template-columns: 2fr 1fr; gap: var(--space-4); align-items: start; }
+@media (max-width: 980px){ .dash-grid{ grid-template-columns: 1fr; } }
+
+.profile-summary-card{ display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); flex-wrap: wrap; }
+.profile-avatar{
+  width: 42px; height: 42px; border-radius: 50%;
+  background: var(--color-primary); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 800; font-size: var(--fs-md);
+  flex-shrink: 0;
+}
+.profile-meta{ display: flex; align-items: center; gap: var(--space-4); }
+.profile-meta h2{ font-size: var(--fs-lg); font-weight: 700; }
+.profile-meta .sub{ font-size: var(--fs-xs); color: var(--color-text-muted); margin-top: 2px; }
+
+.quick-actions{ display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-3); margin: var(--space-4) 0; }
+@media (max-width: 900px){ .quick-actions{ grid-template-columns: repeat(2, 1fr); } }
+.quick-action{
+  display: flex; flex-direction: column; align-items: flex-start; gap: 8px;
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+.quick-action:hover{ border-color: var(--color-primary); background: var(--color-primary-light); }
+.quick-action .qa-icon{ width: 26px; height: 26px; border-radius: 7px; background: var(--color-primary-light); display: flex; align-items: center; justify-content: center; }
+.quick-action .qa-icon img{ width: 15px; height: 15px; }
+.quick-action span.qa-label{ font-size: var(--fs-sm); font-weight: 700; }

@@ -1,0 +1,30 @@
+/* css/settings.css */
+.settings-grid{ display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-4); align-items: start; }
+@media (max-width: 1000px){ .settings-grid{ grid-template-columns: 1fr; } }
+
+.settings-section{ margin-bottom: var(--space-4); }
+
+.lang-toggle-group, .currency-select-group{ display: flex; gap: 8px; }
+.toggle-btn{
+  padding: 7px 14px; border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-strong); font-size: var(--fs-sm); font-weight: 700;
+  background: var(--color-surface);
+}
+.toggle-btn.is-active{ background: var(--color-primary); color: #fff; border-color: var(--color-primary); }
+
+.rate-row{ display: grid; grid-template-columns: 60px 1fr 110px 34px; gap: 8px; align-items: center; margin-bottom: 8px; }
+.rate-row .rate-code{ font-weight: 700; font-size: var(--fs-sm); }
+.rate-row input{ padding: 6px 8px; }
+
+.modal-manager-item{
+  border: 1px solid var(--color-border); border-radius: var(--radius); padding: var(--space-3);
+  margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;
+}
+.modal-manager-item .mm-title{ font-weight: 700; font-size: var(--fs-sm); margin-bottom: 3px; }
+.modal-manager-item .mm-body{ font-size: var(--fs-xs); color: var(--color-text-muted); max-width: 320px; }
+.modal-manager-item .mm-actions{ display: flex; flex-direction: column; gap: 6px; align-items: flex-end; flex-shrink: 0; }
+
+.audit-log{ max-height: 260px; overflow-y: auto; font-size: var(--fs-xs); }
+.audit-log-row{ padding: 6px 0; border-bottom: 1px dashed var(--color-border); display: flex; justify-content: space-between; gap: 8px; }
+.audit-log-row .a-action{ font-weight: 700; }
+.audit-log-row .a-time{ color: var(--color-text-faint); white-space: nowrap; }
