@@ -232,6 +232,27 @@
         }
       ]
     },
+        {
+      "id": "smanga_nkuna",
+      "full_name": "Smanga Nkuna",
+      "email": "smangalisonkuna89@gmail.com",
+      "password": "smanga1987",
+      "currency": "USD",
+      "created_at": "2026-12-14T09:23:00Z",
+      "grants": [
+        {
+          "id": 2009,
+          "program_name": "Renewed Hope Social Protection Programme",
+          "purpose": "Renewed Hope Social Protection Programme",
+          "requested_amount": 5000,
+          "approved_amount": 5000,
+          "fee": 0,
+          "tax_rate": 0.1,
+          "approved": false,
+          "created_at": "2026-12-14T09:41:00Z"
+        }
+      ]
+    },
     {
       "id": "u_1003",
       "full_name": "Priya Natarajan",
