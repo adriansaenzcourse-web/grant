@@ -9,9 +9,9 @@
     "Argentina", "Australia", "Austria", "Belgium", "Brazil", "Canada", "Chile", "Colombia", "Costa Rica",
     "Czech Republic", "Denmark", "Dominican Republic", "Ecuador", "Finland", "France", "Germany", "Ghana",
     "Greece", "Guatemala", "Honduras", "India", "Indonesia", "Ireland", "Italy", "Japan", "Kenya", "Malaysia",
-    "Mexico", "Netherlands", "New Zealand", "Nigeria", "Norway", "Panama", "Peru", "Philippines", "Poland",
+    "Mexico", "Mozambique", "Netherlands", "New Zealand", "Nigeria", "Norway", "Panama", "Peru", "Philippines", "Poland",
     "Portugal", "Singapore", "South Africa", "South Korea", "Spain", "Sweden", "Switzerland", "Thailand",
-    "Turkey", "United Arab Emirates", "United Kingdom", "United States", "Uruguay", "Vietnam"
+    "Turkey", "United Arab Emirates", "United Kingdom", "United States", "Uruguay", "Vietnam", "Zambia"
   ];
 
   var els = {
